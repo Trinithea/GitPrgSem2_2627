@@ -138,7 +138,7 @@ namespace PraceSTextovymiSoubory
             // 3. Jaké znaky (vypište jejich číselné hodnoty - int) jsou použity pro oddělení řádků v "02_log.txt"?
             // Porovnejte ho ve VS Code se soubory "02_log_B.txt" a "02_log_C.txt", které vytvoříte spuštěním předchozího kódu.
             // Jakým znakům odpovídají v ASCII tabulce? --> https://www.ascii-code.com/
-            // *** Třetí část hesla odpovídá číslu velkého písmena v ASCII, které odpovídá odřádkování typu Windows. ***
+            // *** Windowsový soubor je ten, co používá pro odřádkování 2 znaky. Má písmeno A/B/C? ASCII decimální kód správného písmena je třetí částí hesla. ***
 
 
             // --- NÁPOVĚDA 1 k PIN2 ---

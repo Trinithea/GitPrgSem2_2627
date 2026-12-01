@@ -1,0 +1,16 @@
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\bin\Debug\net10.0\DetektivniPraceSeSoubory.exe
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\bin\Debug\net10.0\DetektivniPraceSeSoubory.deps.json
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\bin\Debug\net10.0\DetektivniPraceSeSoubory.runtimeconfig.json
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\bin\Debug\net10.0\DetektivniPraceSeSoubory.runtimeconfig.dev.json
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\bin\Debug\net10.0\DetektivniPraceSeSoubory.dll
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\bin\Debug\net10.0\DetektivniPraceSeSoubory.pdb
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\obj\Debug\net10.0\DetektivniPraceSeSoubory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\obj\Debug\net10.0\DetektivniPraceSeSoubory.AssemblyInfoInputs.cache
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\obj\Debug\net10.0\DetektivniPraceSeSoubory.AssemblyInfo.cs
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\obj\Debug\net10.0\DetektivniPraceSeSoubory.csproj.CoreCompileInputs.cache
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\obj\Debug\net10.0\DetektivniPraceSeSoubory.dll
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\obj\Debug\net10.0\refint\DetektivniPraceSeSoubory.dll
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\obj\Debug\net10.0\DetektivniPraceSeSoubory.pdb
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\obj\Debug\net10.0\DetektivniPraceSeSoubory.genruntimeconfig.cache
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\obj\Debug\net10.0\ref\DetektivniPraceSeSoubory.dll
+C:\Users\mysak\Documents\03_TEACHING\02_SEMINAR_Z_PROGRAMOVANI\26_27\PrgSem2\DetektivniPraceSeSoubory\DetektivniPraceSeSoubory\obj\Debug\net10.0\Detektiv.EC4408BA.Up2Date
